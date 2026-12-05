@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3eee4">
+  <meta name="description" content="拾弦 · 为零基础成人设计的吉他入门课。12 节循序小课，从认识吉他、调音、按和弦到完整弹唱第一首歌。">
+  <title>拾弦 · 零基础吉他课 | 从第一根弦开始</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2326231e'/%3E%3Cpath d='M32 12c12 0 18 10 18 20 0 11-8 20-18 20S14 43 14 32c0-10 6-20 18-20Z' fill='none' stroke='%23f3eee4' stroke-width='2'/%3E%3Cpath d='M24 22v17M32 19v22M40 22v17' stroke='%23d45a36' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script defer src="assets/lessons.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="拾弦，回到首页">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <path d="M22 4c10.5 0 16 9 16 17.5C38 32 31 40 22 40S6 32 6 21.5C6 13 11.5 4 22 4Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M15 14v14M22 11.5v18M29 14v14" stroke="currentColor" stroke-width="1.2" opacity=".75"/>
+        </svg>
+        <span class="brand-text">
+          <strong>拾弦</strong>
+          <small>零基础吉他课</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#roadmap">学习路线</a>
+        <a href="#studio">练习台</a>
+        <a href="#plan">7 天计划</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-progress" href="#roadmap" aria-label="查看课程学习进度">
+          <span class="progress-dot" aria-hidden="true"></span>
+          <span id="headerProgressText">0 / 12 课</span>
+        </a>
+        <button class="btn btn-dark btn-sm" type="button" data-start-first>开始学习</button>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-orbit hero-orbit-a" aria-hidden="true"></div>
+      <div class="hero-orbit hero-orbit-b" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span>GUITAR FROM ZERO · 从零开始</p>
+          <h1>从第一根弦开始，<br><em>弹出你的第一首歌。</em></h1>
+          <p class="hero-lede">不用懂乐理，不用买昂贵设备。每天 20 分钟，跟着 12 节小课，从认识吉他到完整弹唱。你只需要一把琴，和一点想开始的念头。</p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" type="button" data-start-first>
+              开始第 1 课 <span class="btn-arrow" aria-hidden="true">→</span>
+            </button>
+            <a class="btn btn-ghost btn-lg" href="#roadmap">先看看学什么</a>
+          </div>
+
+          <ul class="hero-meta" aria-label="课程信息">
+            <li><strong>12</strong><span>节循序小课</span></li>
+            <li><strong>20</strong><span>分钟 / 天</span></li>
+            <li><strong>0</strong><span>基础要求</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay: .12s">
+          <div class="hero-arch">
+            <span class="arch-grid" aria-hidden="true"></span>
+            <span class="hero-spark spark-a" aria-hidden="true">✦</span>
+            <span class="hero-spark spark-b" aria-hidden="true">✧</span>
+
+            <svg class="guitar-art" viewBox="0 0 420 700" role="img" aria-label="一把暖色木吉他的插画">
+              <defs>
+                <linearGradient id="bodyWood" x1="112" y1="330" x2="320" y2="680" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#e5ad6e"/>
+                  <stop offset=".42" stop-color="#cb824c"/>
+                  <stop offset=".78" stop-color="#a95a32"/>
+                  <stop offset="1" stop-color="#83401f"/>
+                </linearGradient>
+                <radialGradient id="bodyGlow" cx="0" cy="0" r="1" gradientTransform="translate(178 420) rotate(62) scale(220 180)" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#f2c48f" stop-opacity=".65"/>
+                  <stop offset="1" stop-color="#f2c48f" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="neckWood" x1="190" y1="100" x2="230" y2="340" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#6e4328"/>
+                  <stop offset="1" stop-color="#4c2c1b"/>
+                </linearGradient>
+                <filter id="guitarShadow" x="-30%" y="-20%" width="170%" height="170%">
+                  <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#4b2414" flood-opacity=".3"/>
+                </filter>
+                <filter id="softBlur"><feGaussianBlur stdDeviation="18"/></filter>
+                <clipPath id="bodyClip">
+                  <path d="M210 318C174 318 149 344 144 382C140 411 151 432 169 448C151 458 131 481 127 517C120 579 153 646 210 657C267 646 300 579 293 517C289 481 269 458 251 448C269 432 280 411 276 382C271 344 246 318 210 318Z"/>
+                </clipPath>
+              </defs>
+
+              <ellipse cx="220" cy="672" rx="126" ry="18" fill="#6e3a22" opacity=".22" filter="url(#softBlur)"/>
+
+              <g transform="rotate(-7 210 350)" filter="url(#guitarShadow)">
+                <path d="M187 31C197 22 223 22 233 31L241 101C232 111 188 111 179 101L187 31Z" fill="#4d2c1a" stroke="#392013" stroke-width="2"/>
+                <path d="M188 34C199 27 221 27 232 34L237 72C225 79 194 79 183 72L188 34Z" fill="#6e4328" opacity=".55"/>
+
+                <g stroke="#c49a68" stroke-width="2.4" stroke-linecap="round">
+                  <path d="M183 53h-20"/><path d="M183 76h-20"/><path d="M183 99h-20"/>
+                  <path d="M237 53h20"/><path d="M237 76h20"/><path d="M237 99h20"/>
+                </g>
+                <g fill="#d6b27b" stroke="#4b2a18" stroke-width="1">
+                  <ellipse cx="158" cy="53" rx="10" ry="7"/><ellipse cx="158" cy="76" rx="10" ry="7"/><ellipse cx="158" cy="99" rx="10" ry="7"/>
+                  <ellipse cx="262" cy="53" rx="10" ry="7"/><ellipse cx="262" cy="76" rx="10" ry="7"/><ellipse cx="262" cy="99" rx="10" ry="7"/>
+                </g>
+                <circle cx="210" cy="46" r="6.5" fill="none" stroke="#d6b27b" stroke-width="1.4"/>
+                <path d="M207 46h6M210 43v6" stroke="#d6b27b" stroke-width="1.2"/>
+
+                <path d="M190 97h40v254h-40Z" fill="url(#neckWood)" stroke="#3b2215" stroke-width="1.5"/>
+                <path d="M192 101h36v246h-36Z" fill="#51301e"/>
+                <g stroke="#b99a72" stroke-width="1.1" opacity=".8">
+                  <path d="M192 127h36"/><path d="M192 154h36"/><path d="M192 181h36"/>
+                  <path d="M192 208h36"/><path d="M192 235h36"/><path d="M192 262h36"/>
+                  <path d="M192 289h36"/><path d="M192 316h36"/><path d="M192 343h36"/>
+                </g>
+                <g fill="#e7d2ac" opacity=".9">
+                  <circle cx="210" cy="194" r="2.6"/><circle cx="210" cy="248" r="2.6"/>
+                  <circle cx="210" cy="302" r="2.6"/><circle cx="210" cy="330" r="2.6"/>
+                </g>
+                <rect x="188" y="96" width="44" height="8" rx="3" fill="#eadbc1" stroke="#b78e63" stroke-width="1"/>
+
+                <path d="M210 318C174 318 149 344 144 382C140 411 151 432 169 448C151 458 131 481 127 517C120 579 153 646 210 657C267 646 300 579 293 517C289 481 269 458 251 448C269 432 280 411 276 382C271 344 246 318 210 318Z" fill="url(#bodyWood)" stroke="#5d301b" stroke-width="3"/>
+                <path d="M210 318C174 318 149 344 144 382C140 411 151 432 169 448C151 458 131 481 127 517C120 579 153 646 210 657C267 646 300 579 293 517C289 481 269 458 251 448C269 432 280 411 276 382C271 344 246 318 210 318Z" fill="url(#bodyGlow)"/>
+
+                <g clip-path="url(#bodyClip)" stroke="#5d2f1b" fill="none" opacity=".18">
+                  <path d="M110 390C160 402 254 398 314 376" stroke-width="1"/>
+                  <path d="M108 420C166 434 256 430 316 405" stroke-width="1.2"/>
+                  <path d="M115 535C168 548 255 548 306 531" stroke-width="1"/>
+                  <path d="M128 575C177 588 247 586 294 570" stroke-width="1.1"/>
+                  <path d="M142 614C185 624 239 622 278 610" stroke-width="1"/>
+                </g>
+
+                <path d="M144 382C140 411 151 432 169 448C158 459 148 472 141 488C125 457 126 417 144 382Z" fill="#f5cf9d" opacity=".18"/>
+                <path d="M233 442C263 454 284 493 279 548C257 543 241 512 237 478C235 462 233 451 233 442Z" fill="#3d2113" opacity=".52"/>
+                <path d="M233 442C263 454 284 493 279 548" fill="none" stroke="#2e190e" stroke-width="1.4" opacity=".55"/>
+
+                <circle cx="210" cy="493" r="52" fill="none" stroke="#4b2715" stroke-width="2" opacity=".55"/>
+                <circle cx="210" cy="493" r="46" fill="#c58a55" stroke="#61351e" stroke-width="1.2"/>
+                <circle cx="210" cy="493" r="37" fill="#2c1a11"/>
+                <circle cx="210" cy="493" r="42" fill="none" stroke="#e3b77f" stroke-width="1.4" opacity=".45"/>
+                <path d="M180 468c16-8 40-9 58-1" fill="none" stroke="#f0c995" stroke-width="1.2" opacity=".3"/>
+
+                <path d="M176 574h68c5 0 8 4 8 9s-3 9-8 9h-68c-5 0-8-4-8-9s3-9 8-9Z" fill="#462616" stroke="#321c10" stroke-width="1.2"/>
+                <path d="M177 580h66" stroke="#dfc59d" stroke-width="2.2" opacity=".8"/>
+                <g fill="#dbc39c" stroke="#3a2114" stroke-width="1">
+                  <circle cx="184" cy="591" r="2.4"/><circle cx="194" cy="591" r="2.4"/><circle cx="204" cy="591" r="2.4"/>
+                  <circle cx="216" cy="591" r="2.4"/><circle cx="226" cy="591" r="2.4"/><circle cx="236" cy="591" r="2.4"/>
+                </g>
+
+                <g stroke-linecap="round">
+                  <path d="M195 103 184 574" stroke="#d9c6a4" stroke-width="1.2" opacity=".9"/>
+                  <path d="M201 103 193 574" stroke="#e8d7b6" stroke-width="1.1" opacity=".92"/>
+                  <path d="M207 103 202 574" stroke="#f2e3c7" stroke-width="1" opacity=".95"/>
+                  <path d="M213 103 218 574" stroke="#f6ead2" stroke-width=".9" opacity=".95"/>
+                  <path d="M219 103 226 574" stroke="#f9efd9" stroke-width=".8" opacity=".9"/>
+                  <path d="M225 103 236 574" stroke="#fff6e4" stroke-width=".7" opacity=".88"/>
+                </g>
+
+                <circle cx="210" cy="661" r="6" fill="#432515" stroke="#2e180d" stroke-width="1"/>
+              </g>
+            </svg>
+
+            <div class="float-card lesson-float">
+              <span class="float-label">TODAY · 今日目标</span>
+              <strong>认识 6 根弦</strong>
+              <span class="float-meta">第 01 课 · 5 分钟</span>
+              <span class="float-arrow" aria-hidden="true">↗</span>
+            </div>
+
+            <div class="float-card chord-float">
+              <div class="float-chord-head">
+                <span class="float-label">FIRST CHORD</span>
+                <strong>Em</strong>
+              </div>
+              <div class="mini-chord" id="heroMiniChord" aria-hidden="true"></div>
+              <span class="float-meta">你的第一个和弦</span>
+            </div>
+
+            <div class="zero-badge" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <defs><path id="badgeCircle" d="M50,50 m-35,0 a35,35 0 1,1 70,0 a35,35 0 1,1 -70,0"/></defs>
+                <text><textPath href="#badgeCircle">ZERO BASIS · START HERE · ZERO BASIS · </textPath></text>
+              </svg>
+              <span>OK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-ticker" aria-label="课程亮点">
+        <div class="ticker-track">
+          <span>认识吉他</span><i>✦</i><span>调准六根弦</span><i>✦</i><span>按响第一个和弦</span><i>✦</i><span>读懂六线谱</span><i>✦</i><span>学会扫弦</span><i>✦</i><span>完整弹唱</span><i>✦</i>
+          <span aria-hidden="true">认识吉他</span><i aria-hidden="true">✦</i><span aria-hidden="true">调准六根弦</span><i aria-hidden="true">✦</i><span aria-hidden="true">按响第一个和弦</span><i aria-hidden="true">✦</i><span aria-hidden="true">读懂六线谱</span><i aria-hidden="true">✦</i><span aria-hidden="true">学会扫弦</span><i aria-hidden="true">✦</i><span aria-hidden="true">完整弹唱</span><i aria-hidden="true">✦</i>
+        </div>
+      </div>
+    </section>
+
+    <section class="section roadmap" id="roadmap">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-title-wrap">
+            <p class="section-kicker"><span>01</span>学习路线</p>
+            <h2>一条不绕弯的<br><em>上手指南</em></h2>
+          </div>
+          <div class="section-side">
+            <p>四个阶段，12 节课。每节课只解决一个小问题，每完成一节，就离一首完整的歌更近一点。</p>
+            <div class="roadmap-progress">
+              <div class="progress-copy">
+                <span>你的学习进度</span>
+                <strong id="roadmapProgressText">0 / 12</strong>
+              </div>
+              <div class="progress-track" role="progressbar" aria-label="课程完成进度" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="roadmapProgress">
+                <span id="roadmapProgressBar"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stage-grid" id="stageGrid">
+          <noscript><p class="noscript-note">请开启 JavaScript，课程卡片和练习工具才能正常显示。</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section studio" id="studio">
+      <div class="studio-lines" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head studio-head reveal">
+          <div class="section-title-wrap">
+            <p class="section-kicker light"><span>02</span>练习台</p>
+            <h2>把今天要练的，<br><em>直接弹出来。</em></h2>
+          </div>
+          <p class="studio-intro">调音、数拍、查和弦，都放在同一个地方。不需要注册，打开就能用。建议戴上耳机，听得更清楚。</p>
+        </div>
+
+        <div class="studio-shell reveal">
+          <div class="studio-tabs" role="tablist" aria-label="练习工具">
+            <button class="studio-tab is-active" type="button" role="tab" id="tab-tuner" aria-selected="true" aria-controls="panel-tuner" tabindex="0" data-tool="tuner">
+              <span class="tab-index">01</span>
+              <span class="tab-copy"><strong>调音器</strong><small>TUNER</small></span>
+              <span class="tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="studio-tab" type="button" role="tab" id="tab-metronome" aria-selected="false" aria-controls="panel-metronome" tabindex="-1" data-tool="metronome">
+              <span class="tab-index">02</span>
+              <span class="tab-copy"><strong>节拍器</strong><small>METRONOME</small></span>
+              <span class="tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="studio-tab" type="button" role="tab" id="tab-chords" aria-selected="false" aria-controls="panel-chords" tabindex="-1" data-tool="chords">
+              <span class="tab-index">03</span>
+              <span class="tab-copy"><strong>和弦库</strong><small>CHORDS</small></span>
+              <span class="tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <div class="studio-tab-note">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <p>所有工具都在浏览器本地运行，不上传任何声音。</p>
+            </div>
+          </div>
+
+          <div class="studio-panels">
+            <section class="tool-panel is-active" id="panel-tuner" role="tabpanel" aria-labelledby="tab-tuner">
+              <div class="tool-heading">
+                <div>
+                  <p class="tool-eyebrow">STANDARD TUNING · A4 = 440Hz</p>
+                  <h3>先把音调准</h3>
+                </div>
+                <span class="tool-hint">一次只拨一根弦</span>
+              </div>
+
+              <div class="tuner-main">
+                <div class="tuner-display">
+                  <div class="tuner-string-tabs" role="group" aria-label="选择要调的琴弦">
+                    <button class="string-btn is-active" type="button" data-string="0" aria-pressed="true"><span>6</span><strong>E</strong><small>低音</small></button>
+                    <button class="string-btn" type="button" data-string="1" aria-pressed="false"><span>5</span><strong>A</strong><small></small></button>
+                    <button class="string-btn" type="button" data-string="2" aria-pressed="false"><span>4</span><strong>D</strong><small></small></button>
+                    <button class="string-btn" type="button" data-string="3" aria-pressed="false"><span>3</span><strong>G</strong><small></small></button>
+                    <button class="string-btn" type="button" data-string="4" aria-pressed="false"><span>2</span><strong>B</strong><small></small></button>
+                    <button class="string-btn" type="button" data-string="5" aria-pressed="false"><span>1</span><strong>E</strong><small>高音</small></button>
+                  </div>
+
+                  <div class="tuner-note-row">
+                    <div class="tuner-note">
+                      <span id="tunerNote">E</span><small id="tunerOctave">2</small>
+                    </div>
+                    <div class="tuner-readout">
+                      <strong id="tunerFeedback">等待拨弦</strong>
+                      <span id="tunerFreq">82.41 Hz</span>
+                    </div>
+                    <span class="tuner-cents" id="tunerCents">—</span>
+                  </div>
+
+                  <div class="tuner-meter-wrap">
+                    <div class="tuner-meter" id="tunerMeter" aria-hidden="true">
+                      <div class="meter-zones">
+                        <span class="zone-flat"></span><span class="zone-good"></span><span class="zone-sharp"></span>
+                      </div>
+                      <span class="meter-center"></span>
+                      <span class="meter-marker" id="tunerMarker"></span>
+                    </div>
+                    <div class="meter-labels"><span>−50 偏低</span><span>准</span><span>偏高 +50</span></div>
+                  </div>
+                </div>
+
+                <div class="tuner-side">
+                  <div class="mic-status">
+                    <span class="mic-indicator" id="micIndicator" aria-hidden="true"></span>
+                    <div>
+                      <strong id="micStatusTitle">麦克风未开启</strong>
+                      <span id="micStatusSub">允许麦克风后，拨响琴弦即可读数</span>
+                    </div>
+                  </div>
+                  <div class="tuner-actions">
+                    <button class="btn btn-primary btn-full" type="button" id="tunerMicBtn">开启麦克风</button>
+                    <button class="btn btn-outline btn-full" type="button" id="tunerToneBtn">听这根弦的标准音</button>
+                  </div>
+                  <p class="field-note" id="tunerHint">麦克风权限只用于识别音高，声音不会离开你的设备。</p>
+                </div>
+              </div>
+
+              <div class="tuner-guide" aria-label="调音三步">
+                <div><span>01</span><strong>拨响一根弦</strong><small>从 6 弦开始，一次一根</small></div>
+                <div><span>02</span><strong>等读数稳定</strong><small>看指针偏向哪一边</small></div>
+                <div><span>03</span><strong>小幅转动旋钮</strong><small>边转边拨，不要硬拧</small></div>
+              </div>
+            </section>
+
+            <section class="tool-panel" id="panel-metronome" role="tabpanel" aria-labelledby="tab-metronome" hidden>
+              <div class="tool-heading">
+                <div>
+                  <p class="tool-eyebrow">KEEP THE TIME · 40—200 BPM</p>
+                  <h3>把拍子数进身体里</h3>
+                </div>
+                <span class="tool-hint">第一拍为重音</span>
+              </div>
+
+              <div class="metro-main">
+                <div class="metro-visual">
+                  <div class="tempo-orbit">
+                    <span class="orbit-mark mark-top" aria-hidden="true"></span>
+                    <span class="orbit-mark mark-bottom" aria-hidden="true"></span>
+                    <div class="tempo-display">
+                      <strong id="bpmDisplay">80</strong>
+                      <span>BPM</span>
+                    </div>
+                  </div>
+                  <div class="beat-dots" id="beatDots" aria-hidden="true"></div>
+                  <p class="tempo-name" id="tempoName">中板 · Moderato</p>
+                </div>
+
+                <div class="metro-controls">
+                  <div class="range-row">
+                    <label for="bpmRange">速度</label>
+                    <span>40</span>
+                    <input type="range" id="bpmRange" min="40" max="200" step="1" value="80" aria-label="节拍速度，每分钟 40 到 200 拍">
+                    <span>200</span>
+                  </div>
+                  <div class="tempo-adjust">
+                    <button class="chip-btn" type="button" data-bpm-step="-5" aria-label="速度减 5">−5</button>
+                    <span>每次调整 5 BPM</span>
+                    <button class="chip-btn" type="button" data-bpm-step="5" aria-label="速度加 5">+5</button>
+                  </div>
+                  <div class="metro-options">
+                    <button class="tap-btn" type="button" id="tapTempo">点击打拍<small>TAP TEMPO</small></button>
+                    <label class="select-wrap">
+                      <span class="sr-only">拍号</span>
+                      <select id="timeSignature">
+                        <option value="4">4 / 4 拍</option>
+                        <option value="3">3 / 4 拍</option>
+                        <option value="2">2 / 4 拍</option>
+                      </select>
+                    </label>
+                  </div>
+                  <button class="btn btn-primary btn-full metro-toggle" type="button" id="metroToggle">
+                    <span class="play-icon" aria-hidden="true"></span>
+                    <span id="metroToggleText">开始节拍</span>
+                  </button>
+                  <p class="field-note">练习时把节拍器当作“乐队”，不要跟着它赶，也不要等它。</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="tool-panel" id="panel-chords" role="tabpanel" aria-labelledby="tab-chords" hidden>
+              <div class="tool-heading">
+                <div>
+                  <p class="tool-eyebrow">OPEN CHORDS · 0—3 FRETS</p>
+                  <h3>十个够用的开放和弦</h3>
+                </div>
+                <span class="tool-hint">点一下，听见它</span>
+              </div>
+
+              <div class="chord-selector" id="chordSelector" role="group" aria-label="选择和弦"></div>
+
+              <div class="chord-main">
+                <div class="chord-visual">
+                  <span class="diagram-label">LEFT HAND FINGERING</span>
+                  <div class="chord-diagram" id="chordDiagram"></div>
+                  <div class="chord-audio-actions">
+                    <button class="btn btn-primary btn-full" type="button" id="playChord">听一听 Em</button>
+                    <button class="text-btn" type="button" id="playProgression">试听 C–G–Am–Fmaj7 <span aria-hidden="true">→</span></button>
+                  </div>
+                </div>
+                <div class="chord-info">
+                  <span class="chord-eyebrow" id="chordEyebrow">第一个和弦 · 最简单</span>
+                  <div class="chord-title-row">
+                    <h4 id="chordName">Em</h4>
+                    <div>
+                      <strong id="chordFullName">E 小三和弦</strong>
+                      <span class="difficulty" id="chordDifficulty" aria-label="难度 1 星">难度 <i class="filled"></i><i></i><i></i></span>
+                    </div>
+                  </div>
+                  <p class="chord-tip" id="chordTip"></p>
+                  <div class="finger-list-wrap">
+                    <span class="detail-label">怎么按</span>
+                    <ul class="finger-list" id="fingerList"></ul>
+                  </div>
+                  <div class="chord-bottom">
+                    <button class="btn btn-outline" type="button" id="randomChord">随机换一个</button>
+                    <p>先逐弦拨清楚，再扫和弦。<br>杂音往往来自“差一点”的位置。</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <p class="studio-footnote">没有麦克风？点击「听这根弦的标准音」，用耳朵对照同样可以调音。练习前记得先调音。试听音色由浏览器实时合成，仅用于辅助辨认。</p>
+      </div>
+    </section>
+
+    <section class="section plan" id="plan">
+      <div class="container plan-layout">
+        <div class="plan-intro reveal">
+          <p class="section-kicker"><span>03</span>7 天启动计划</p>
+          <h2>别等准备好，<br><em>先练 20 分钟。</em></h2>
+          <p class="plan-lede">第一周不需要练到“像样”。只要每天都坐下来，让手指记住琴弦的位置。七天之后，你会拥有一段完整的四和弦循环。</p>
+
+          <div class="week-progress">
+            <div class="week-progress-copy">
+              <span>本周完成</span>
+              <strong><span id="planProgressCount">0</span> / 7 天</strong>
+            </div>
+            <div class="week-progress-track" role="progressbar" aria-label="七天计划完成进度" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" id="planProgress">
+              <span id="planProgressBar"></span>
+            </div>
+          </div>
+
+          <div class="timer-card">
+            <div class="timer-copy">
+              <span class="tool-eyebrow">FOCUS SESSION · 20 MIN</span>
+              <h3>今天，先练 20 分钟</h3>
+              <p>计时开始后，只做今天这一件事。手机翻面，消息等会儿再回。</p>
+            </div>
+            <div class="timer-body">
+              <div class="timer-dial" id="timerDial">
+                <div class="timer-inner">
+                  <strong id="timerDisplay">20:00</strong>
+                  <span id="timerState">准备开始</span>
+                </div>
+              </div>
+              <div class="timer-actions">
+                <button class="btn btn-light btn-full" type="button" id="timerToggle">开始计时</button>
+                <button class="text-btn text-btn-light" type="button" id="timerReset">重置</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="week-panel reveal" style="--delay: .1s">
+          <div class="week-panel-head">
+            <div>
+              <span class="detail-label">WEEK 01 · 从零到第一首歌</span>
+              <h3>每天只做一件小事</h3>
+            </div>
+            <span class="week-stamp">按自己的节奏来</span>
+          </div>
+          <div class="week-list" id="weekList"></div>
+          <p class="week-note">完成打勾会保存在当前浏览器。不需要连续打卡，断了一天也可以从今天继续。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal">
+          <p class="section-kicker"><span>04</span>常见问题</p>
+          <h2>开始之前，<br><em>你可能会问。</em></h2>
+          <p>没有愚蠢的问题。每个弹得很好的人，都曾经不知道这些。</p>
+          <span class="faq-mark" aria-hidden="true">?</span>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary><span>真的零基础也能学吗？</span><i aria-hidden="true"></i></summary>
+            <div class="faq-answer"><p>可以。这门课默认你从来没有碰过吉他，也不认识五线谱。课程从“哪根是 6 弦”开始，每一步都给出具体动作，而不是抽象概念。你只需要每天留出 20 分钟。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>每天要练多久？</span><i aria-hidden="true"></i></summary>
+            <div class="faq-answer"><p>建议每天 20 分钟，每周 5 天。比起周末一次练两小时，短而频繁的练习更有效。手指开始疼就休息，第二天再继续。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>手指疼是正常的吗？</span><i aria-hidden="true"></i></summary>
+            <div class="faq-answer"><p>初期指尖会有压痛，起茧后通常会缓解，这是正常的。但刺痛、麻木、关节疼痛不是“坚持一下就好”的信号，请立刻停下来。不要为了尽快起茧而长时间硬按。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>需要先学乐理吗？</span><i aria-hidden="true"></i></summary>
+            <div class="faq-answer"><p>不需要。你会在弹奏中顺带认识节拍、音名和和弦，这比先背一堆概念更容易。等你能弹几首歌，再系统补乐理也不迟。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>调音器打不开，没有麦克风权限？</span><i aria-hidden="true"></i></summary>
+            <div class="faq-answer"><p>浏览器只允许网页在本地服务或 HTTPS 下使用麦克风。请关掉当前页面，双击文件夹里的 <code>start.bat</code>，从自动打开的 localhost 页面进入，再点击“开启麦克风”并允许权限。如果仍然不行，可以点击“听这根弦的标准音”用耳朵对照，或使用手机调音器 App。声音不会上传，所有音频都在你的浏览器里处理。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>第一把吉他怎么选？</span><i aria-hidden="true"></i></summary>
+            <div class="faq-answer"><p>优先选一把弦距合适、手感不费力的民谣吉他。预算有限时，合板琴也能开始；比起“买贵的”，更重要的是让有经验的人帮你看看弦距和琴颈。不要买装饰性过强、无法调准的玩具琴。</p></div>
+          </details>
+          <details class="faq-item">
+            <summary><span>木吉他还是电吉他？</span><i aria-hidden="true"></i></summary>
+            <div class="faq-answer"><p>想弹唱、喜欢原声，就从民谣木吉他开始；喜欢摇滚、乐队，可以直接选电吉他。两者左右手的核心动作相通，先学哪一个都不会白费。用你真正想弹的声音做决定。</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="cta-lines" aria-hidden="true"></div>
+      <div class="container cta-inner reveal">
+        <p class="section-kicker light"><span>05</span>READY WHEN YOU ARE</p>
+        <h2>今天，先拨响<br><em>一根弦。</em></h2>
+        <p>不用等一个“适合开始”的日子。现在坐下，把琴抱好，第一课只要 5 分钟。</p>
+        <button class="btn btn-primary btn-lg" type="button" data-start-first>开始第 1 课 <span class="btn-arrow" aria-hidden="true">→</span></button>
+        <div class="cta-meta"><span>12 节课</span><i>✦</i><span>永久免费</span><i>✦</i><span>进度保存在本地</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#top" aria-label="拾弦，回到首页">
+          <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+            <path d="M22 4c10.5 0 16 9 16 17.5C38 32 31 40 22 40S6 32 6 21.5C6 13 11.5 4 22 4Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M15 14v14M22 11.5v18M29 14v14" stroke="currentColor" stroke-width="1.2" opacity=".75"/>
+          </svg>
+          <span class="brand-text"><strong>拾弦</strong><small>零基础吉他课</small></span>
+        </a>
+        <p>为每一个想学琴的普通人而做。<br>把练习变成日常，而不是任务。</p>
+      </div>
+      <div class="footer-links">
+        <div><span>课程</span><a href="#roadmap">学习路线</a><a href="#studio">练习台</a><a href="#plan">7 天计划</a></div>
+        <div><span>开始</span><button type="button" class="footer-link-btn" data-start-first>第 1 课：认识吉他</button><a href="#faq">常见问题</a><button type="button" class="footer-link-btn" id="resetProgress">重置学习进度</button></div>
+      </div>
+      <div class="footer-string" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="footerYear">2026</span> 拾弦 SHIXIAN · 慢慢弹，比较快</p>
+      <p>建议使用 Chrome / Edge · 戴耳机练习更清楚</p>
+    </div>
+  </footer>
+
+  <div class="lesson-modal" id="lessonModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-lesson></div>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="lessonModalTitle">
+      <button class="modal-close" type="button" data-close-lesson aria-label="关闭课程">
+        <span></span><span></span>
+      </button>
+      <div class="modal-scroll" id="modalScroll">
+        <div class="lesson-modal-head">
+          <div class="lesson-meta">
+            <span id="modalStage">阶段一 · 准备</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span id="modalDuration">5 分钟</span>
+          </div>
+          <span class="lesson-modal-number" id="modalNumber">01</span>
+        </div>
+        <h2 id="lessonModalTitle"></h2>
+        <p class="lesson-modal-intro" id="lessonModalIntro"></p>
+        <div class="objective-box">
+          <span class="detail-label">上完这一课，你会</span>
+          <ul id="lessonObjectives"></ul>
+        </div>
+        <div class="lesson-content" id="lessonContent"></div>
+        <div class="lesson-practice">
+          <span class="practice-label"><i aria-hidden="true"></i>今天这样练</span>
+          <p id="lessonPractice"></p>
+        </div>
+        <div class="lesson-tip">
+          <span>小提醒</span>
+          <p id="lessonTip"></p>
+        </div>
+        <div class="lesson-modal-actions">
+          <button class="btn btn-primary" type="button" id="completeLesson">标记这一课完成</button>
+          <button class="btn btn-outline" type="button" id="nextLesson">下一课 <span aria-hidden="true">→</span></button>
+        </div>
+        <p class="lesson-save-note">进度会自动保存在这个浏览器里。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

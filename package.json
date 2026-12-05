@@ -1,0 +1,9 @@
+{
+  "name": "shixian-guitar-course",
+  "version": "1.0.0",
+  "private": true,
+  "description": "拾弦 · 零基础吉他课：一个可以边学边练的本地互动网站",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
