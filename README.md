@@ -4,7 +4,13 @@
 
 ![拾弦首页预览](preview.png)
 
-## 怎么打开
+## 在线访问
+
+**https://mingqiang77.github.io/shixian-guitar/**
+
+这是 GitHub Pages 免费托管的公网地址，手机和电脑都能直接打开，不需要安装任何东西。线上版本使用 HTTPS，麦克风调音器也可以正常申请权限。
+
+## 本地打开
 
 ### 推荐：双击 `start.bat`
 
